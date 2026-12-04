@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Reyes Barzola"
     given-names: "Byron Francisco"
-    affiliation: "Department of Smart-City Engineering, Hanyang University"
+    affiliation: "Department of Smart City Engineering, Hanyang University ERICA"
 version: "1.0.0"
 date-released: "2026-12-04"
 repository-code: "https://github.com/ByronReyes0608/guayaquil-urban-expansion-rfca"

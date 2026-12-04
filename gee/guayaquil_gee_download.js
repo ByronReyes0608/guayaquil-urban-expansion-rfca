@@ -4,8 +4,8 @@ SUBSTEP 1 - RAW DATA DOWNLOAD (GOOGLE EARTH ENGINE)
 Thesis: Projecting Urban Expansion to 2040 in Guayaquil, Ecuador, Using a
         Hybrid Random Forest-CA-Markov Model to Assess Municipal Land-Use and
         Territorial Planning Instruments
-Author: Byron Francisco Reyes Barzola - MSc Smart-City Engineering,
-        Hanyang University
+Author: Byron Francisco Reyes Barzola - MSc Global Smart City Engineering,
+        Hanyang University ERICA
 Thesis Section 3.2 and Substep 1 of Chapter 4. Licence: MIT (see LICENSE).
 =============================================================================
 

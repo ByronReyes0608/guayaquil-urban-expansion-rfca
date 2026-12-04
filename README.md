@@ -1,6 +1,6 @@
 # Projecting urban expansion in Guayaquil, Ecuador, to 2040 with a hybrid Random Forest–CA-Markov model
 
-Code for the MSc thesis *Projecting Urban Expansion to 2040 in Guayaquil, Ecuador, Using a Hybrid Random Forest–CA-Markov Model to Assess Municipal Land-Use and Territorial Planning Instruments* (Byron Francisco Reyes Barzola, MSc Smart-City Engineering, Hanyang University, 2027).
+Code for the MSc thesis *Projecting Urban Expansion to 2040 in Guayaquil, Ecuador, Using a Hybrid Random Forest–CA-Markov Model to Assess Municipal Land-Use and Territorial Planning Instruments* (Byron Francisco Reyes Barzola, MSc Global Smart City Engineering, Hanyang University ERICA, 2027).
 
 The repository contains the Google Earth Engine script that downloads the raster data, the Python scripts that screen the drivers, fit the transition model, calibrate and validate the cellular automaton, project urban land to 2030, 2035 and 2040, simulate six planning strategies and assess the results against Guayaquil's Development and Territorial Planning Plan (PDOT) and Land Use and Management Plan (PUGS), and the shared configuration and software environment. The thesis describes the method of each script in Chapter 4; this repository holds the complete code.
 
@@ -228,4 +228,4 @@ The code is released under the MIT licence (`LICENSE`). The input data keep thei
 
 ## Contact
 
-Byron Francisco Reyes Barzola, MSc Smart-City Engineering, Department of Smart-City Engineering, Hanyang University, Ansan, Republic of Korea.
+Byron Francisco Reyes Barzola, MSc Global Smart City Engineering, Department of Smart City Engineering, Hanyang University ERICA, Ansan, Republic of Korea.
