@@ -1,0 +1,32 @@
+# Conda environment for the Python part of the Guayaquil urban-expansion thesis:
+# Substeps 7 to 12 and the sensitivity analysis (thesis Sections 4.3 to 4.9).
+# Versions are those installed when the scripts were run on Windows (win-64).
+# The exact builds of that environment are listed in
+# environment.thesis.win-64.explicit.txt.
+#
+# Create:   conda env create --file environment.yml
+# Activate: conda activate thesis_geospatial
+name: thesis_geospatial
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python==3.14.10
+
+  # Raster and vector input/output
+  - gdal==3.13.3          # GDAL library and its osgeo bindings (used by rasterio)
+  - rasterio==1.5.2       # raster input/output and rasterisation (s7-s12)
+  - geopandas==1.2.0      # PUGS and PDOT layers from the file geodatabase (s12)
+  - pyogrio==0.13.0       # file-geodatabase reader used by GeoPandas
+
+  # Arrays, statistics and Random Forest
+  - numpy==2.5.4
+  - pandas==3.1.1
+  - scipy==1.18.1         # distance transforms, neighbourhood filters, clustering
+  - scikit-learn==1.9.1   # Random Forest, spatial cross-validation, metrics
+  - joblib==1.6.0         # saving and loading the fitted Random Forest
+
+  # Figures, tables and reports
+  - matplotlib==3.11.2
+  - openpyxl==3.1.5       # Excel tables
+  - python-docx==1.2.0    # Word run reports

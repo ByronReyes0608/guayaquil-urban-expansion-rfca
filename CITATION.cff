@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis and this repository as below."
+title: "guayaquil-urban-expansion-rfca: code for projecting urban expansion in Guayaquil, Ecuador, with a hybrid Random Forest-CA-Markov model"
+type: software
+authors:
+  - family-names: "Reyes Barzola"
+    given-names: "Byron Francisco"
+    affiliation: "Department of Smart-City Engineering, Hanyang University"
+version: "1.0.0"
+date-released: "2026-12-04"
+repository-code: "https://github.com/ByronReyes0608/guayaquil-urban-expansion-rfca"
+url: "https://github.com/ByronReyes0608/guayaquil-urban-expansion-rfca"
+license: MIT
+keywords:
+  - urban expansion
+  - cellular automata
+  - Random Forest
+  - CA-Markov
+  - land-use planning
+  - Guayaquil
+  - Ecuador
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Projecting Urban Expansion to 2040 in Guayaquil, Ecuador, Using a Hybrid Random Forest-CA-Markov Model to Assess Municipal Land-Use and Territorial Planning Instruments"
+  authors:
+    - family-names: "Reyes Barzola"
+      given-names: "Byron Francisco"
+  institution:
+    name: "Hanyang University"
+  year: 2027
