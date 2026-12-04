@@ -1,0 +1,24 @@
+# Input data and generated outputs are not distributed with the code
+Data/*
+!Data/README.md
+Results/
+Results_corrected/
+Writing/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# GIS side files
+*.aux.xml
+*.ovr
+*.lock
+*.gdb/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
