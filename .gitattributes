@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.py   text diff=python
+*.js   text
+*.md   text
+*.yml  text
